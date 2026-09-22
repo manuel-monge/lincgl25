@@ -4,26 +4,27 @@
 source $env(PDK_ROOT)/$env(PDK)/libs.tech/xschem/xschemrc
 
 ## Project Details
-set PROJECT_NAME lincgl25
+set PROJECT_NAME lincgl25-pmu
 
 ## Libraries
 set IHP_SG13G2 $env(PDK_ROOT)/$env(PDK)/libs.tech
 set XSCHEM_LIBRARY_PATH {}
 append XSCHEM_LIBRARY_PATH :${XSCHEM_SHAREDIR}/xschem_library/devices
 append XSCHEM_LIBRARY_PATH :${XSCHEM_SHAREDIR}/xschem_library
+append XSCHEM_LIBRARY_PATH :${IHP_SG13G2}/xschem
 append XSCHEM_LIBRARY_PATH :${IHP_SG13G2}/xschem/sg13g2_pr
 append XSCHEM_LIBRARY_PATH :${IHP_SG13G2}/xschem/sg13g2_stdcells
 append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/${PROJECT_NAME}/analog
+append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/${PROJECT_NAME}/analog/core
+append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/${PROJECT_NAME}/analog/tb
+append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/${PROJECT_NAME}/analog/top
 append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/${PROJECT_NAME}/libraries/openpdk-libraries/ihp-sg13g2/sg13g2_io/xschem
 append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/unic-cass-2025-analog-team1/TEAM1-main
-append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/ihp2603/analog/core
-append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/ihp2603/analog/tb
-append XSCHEM_LIBRARY_PATH :$env(HOME)/shared/designs/ihp2603/analog/top
 
 puts stderr "XSCHEM_LIBRARY_PATH: $XSCHEM_LIBRARY_PATH"
 
 ## Directory where simulations, netlist, and simulator outputs are placed
-set netlist_dir $env(HOME)/shared/${PROJECT_NAME}/simulations/ngspice
+set netlist_dir $env(HOME)/shared/designs/${PROJECT_NAME}/simulations/ngspice
 
 #### if set to 1 full zoom will center the drawing instead of anhoring to lower
 #### left corner. Default: 0

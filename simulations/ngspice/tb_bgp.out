@@ -1,0 +1,11 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: /home/designer/shared/designs/lincgl25-pmu/analog/tb/tb_bgp.sch
+
+binary raw file "/home/designer/shared/designs/lincgl25-pmu/simulations/ngspice/tb_bgp.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+internal error -- illegal instruction

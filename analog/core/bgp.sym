@@ -1,0 +1,33 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+L 4 0 -80 0 -60 {}
+L 4 0 60 0 80 {}
+L 4 -60 -20 -40 -20 {}
+L 4 40 -20 60 -20 {}
+L 4 -60 0 -40 0 {}
+L 4 40 20 60 20 {}
+L 4 40 40 60 40 {}
+B 5 -62.5 -22.5 -57.5 -17.5 {name=fba dir=inout}
+B 5 -62.5 -2.5 -57.5 2.5 {name=fbb dir=inout}
+B 5 -2.5 -82.5 2.5 -77.5 {name=VDD dir=inout}
+B 5 57.5 -22.5 62.5 -17.5 {name=VBGP dir=inout}
+B 5 -2.5 77.5 2.5 82.5 {name=VSS dir=inout}
+B 5 57.5 17.5 62.5 22.5 {name=ISRC1UA dir=inout}
+B 5 57.5 37.5 62.5 42.5 {name=ISNK1UA dir=inout}
+P 4 5 40 -60 -40 -60 -40 60 40 60 40 -60 {}
+T {fba} -35 -24 0 0 0.2 0.2 {}
+T {fbb} -35 -4 0 0 0.2 0.2 {}
+T {@symname} -29.5 -56 0 0 0.2 0.2 {}
+T {@name} 45 -72 0 0 0.2 0.2 {}
+T {VDD} 25 -74 0 1 0.2 0.2 {}
+T {VBGP} 35 -24 0 1 0.2 0.2 {}
+T {VSS} 25 66 0 1 0.2 0.2 {}
+T {ISRC1UA} 35 16 0 1 0.2 0.2 {}
+T {ISNK1UA} 35 36 0 1 0.2 0.2 {}
