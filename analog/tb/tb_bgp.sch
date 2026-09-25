@@ -25,7 +25,7 @@ m=1
 value=1p
 footprint=1206
 device="ceramic capacitor"}
-C {vsource.sym} 140 -390 0 0 {name=V1 value=1.2 savecurrent=false}
+C {vsource.sym} 140 -390 0 0 {name=V1 value=1.25 savecurrent=false}
 C {gnd.sym} 140 -360 0 0 {name=l1 lab=GND}
 C {vsource.sym} 220 -390 0 0 {name=V2 value=0 savecurrent=false}
 C {gnd.sym} 220 -360 0 0 {name=l2 lab=GND}
@@ -39,8 +39,8 @@ C {code_shown.sym} 900 -420 0 0 {name=NGSPICE only_toplevel=false value="
 .control
   set filetype=ascii
   write tb_bgp.raw
-  dc TEMP 20 50 1
-  write tb_bgp_dc.raw
+  dc TEMP -80 125 1
+  write tb_bgp_dc_temp.raw
 .endc
 "}
 C {launcher.sym} 320 -260 0 0 {name=h1
@@ -59,8 +59,8 @@ C {lab_pin.sym} 440 -340 0 1 {name=p7 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 440 -540 0 1 {name=p8 sig_type=std_logic lab=VDD}
 C {ngspice_probe.sym} 360 -460 0 0 {name=r1}
 C {lab_pin.sym} 780 -460 0 1 {name=p2 sig_type=std_logic lab=VBGP}
-C {vsource.sym} 580 -370 0 0 {name=V3 value=0.6 savecurrent=false}
+C {vsource.sym} 580 -370 0 0 {name=V3 value=0.55 savecurrent=false}
 C {lab_pin.sym} 580 -320 0 1 {name=p3 sig_type=std_logic lab=VSS}
-C {vsource.sym} 680 -370 0 0 {name=V4 value=0.6 savecurrent=false}
+C {vsource.sym} 680 -370 0 0 {name=V4 value=0.55 savecurrent=false}
 C {lab_pin.sym} 680 -320 0 1 {name=p4 sig_type=std_logic lab=VSS}
-C {core/bgp.sym} 440 -440 0 0 {name=x1}
+C {bgp_02.sym} 440 -440 0 0 {name=x1}

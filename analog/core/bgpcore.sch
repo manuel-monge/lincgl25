@@ -1,8 +1,9 @@
-v {xschem version=3.4.6 file_version=1.2}
+v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
 S {}
+F {}
 E {}
 N 450 -590 500 -590 {lab=Z}
 N 450 -540 780 -540 {lab=Z}
@@ -123,16 +124,16 @@ N 1320 -100 1320 -60 {lab=VSS}
 N 1100 -60 1320 -60 {lab=VSS}
 C {sg13g2_pr/sg13_lv_pmos.sym} 380 -590 0 1 {name=M1
 l=1u
-w=160u
-ng=16
+w=200u
+ng=20
 m=1
 model=sg13_lv_pmos
 spiceprefix=X
 }
 C {sg13g2_pr/sg13_lv_pmos.sym} 520 -590 0 0 {name=M2
 l=1u
-w=160u
-ng=16
+w=200u
+ng=20
 m=1
 model=sg13_lv_pmos
 spiceprefix=X
@@ -152,8 +153,8 @@ l=10.0e-6
 m=8}
 C {sg13g2_pr/sg13_lv_pmos.sym} 820 -590 0 0 {name=M3
 l=1u
-w=160u
-ng=16
+w=200u
+ng=20
 m=1
 model=sg13_lv_pmos
 spiceprefix=X
@@ -200,16 +201,16 @@ C {iopin.sym} 450 -520 0 1 {name=p7 lab=Z}
 C {iopin.sym} 900 -500 0 0 {name=p1 lab=VBGP}
 C {sg13g2_pr/sg13_lv_pmos.sym} 1080 -590 0 0 {name=M4
 l=1u
-w=160u
-ng=16
+w=10u
+ng=1
 m=1
 model=sg13_lv_pmos
 spiceprefix=X
 }
 C {sg13g2_pr/sg13_lv_pmos.sym} 1300 -590 0 0 {name=M5
 l=1u
-w=160u
-ng=16
+w=10u
+ng=1
 m=1
 model=sg13_lv_pmos
 spiceprefix=X
